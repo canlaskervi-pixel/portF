@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #1f242d;
+    color: #fff;
+    padding-top: 90px;
+}
+
+/* HEADER / NAVBAR */
+header {
+    width: 100%;
+    padding: 1.5rem 9%;
+    background: #1f242d;
+    z-index: 1000;
+}
+
+/* Add spacing so content is not hidden behind fixed navbar */
+body {
+    padding-top: 100px;
+}
+
+/* HOME SECTION */
+.home {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    min-height: 100vh;
+    padding: 0 9%;
+}
+
+.home-content h3 {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.home-content h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    margin: -3px 0;
+}
+
+.home-content span {
+    color: #0ef;
+}
+
+.home-content p {
+    font-size: 1.1rem;
+    margin: 2rem 0;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    padding: 1rem 2.8rem;
+    background: #0ef;
+    border-radius: 4rem;
+    font-size: 1.1rem;
+    color: #323946;
+    letter-spacing: .1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: .5s ease;
+}
+
+.btn:hover {
+    box-shadow: 0 0 1rem #0ef;
+}
+
+/* IMAGE */
+.home-img img {
+    width: 20vw;
+    border-radius: 50%;
+    background: #0ef;
+    padding: 5px;
+}
+
+/* ANIMATIONS */
+@keyframes slideFromLeft {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideFromRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.home-content {
+    animation: slideFromRight 1s ease-out forwards;
+}
+
+.home-img {
+    animation: slideFromLeft 1s ease-out forwards;
+}
+
+/* MENU TOGGLE (for mobile) */
+.menu-toggle {
+    display: none;
+    font-size: 2rem;
+    color: #0ef;
+    cursor: pointer;
+}

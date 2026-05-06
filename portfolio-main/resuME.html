@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kervi Santos - Resume</title>
+
+    <link rel="stylesheet" href="aboutMe.css">
+    <link rel="stylesheet" href="navbar.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">
+            <img src="images/logo.png" alt="Logo">
+        </div>
+
+        <div class="menu-toggle" id="menu-toggle">☰</div>
+
+        <nav class="nav-links" id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="resume.html" class="active">Resume</a>
+            <a href="contact.html">Contact</a>
+            <a href="Education.html">Educational</a>
+        </nav>
+    </header>
+
+    <!-- RESUME CONTENT -->
+    <div class="resume-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="profile-img-container">
+                <div class="hexagon">
+                    <img src="images/akolangto.jpg" alt="Kervi Santos">
+                </div>
+            </div>
+
+            <section class="contact-info">
+                <h3>Contact</h3>
+                <p>Email: kervi.santos@email.com</p>
+                <p>Phone: 09816721779</p>
+                <p>Location: Mabalacat City, PH</p>
+            </section>
+
+            <section class="skills">
+                <h3>Skills</h3>
+                <ul>
+                    <li>Frontend Development</li>
+                    <li>Python Programming</li>
+                    <li>Java Logic</li>
+                    <li>Graphic Design</li>
+                    <li>UI/UX Design</li>
+                </ul>
+            </section>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <header>
+                <h1>Kervi <span class="highlight">Santos</span></h1>
+                <h2>Frontend Developer</h2>
+            </header>
+
+            <section class="summary">
+                <h3>Profile</h3>
+                <p>
+                    A dedicated Associate in Computer Technology student with a strong focus on building interactive,
+                    user-centric web applications and community-driven technology projects.
+                </p>
+            </section>
+
+            <section class="experience">
+                <h3>Projects & Experience</h3>
+
+                <div class="item">
+                    <h4>Assessment</h4>
+                    <span class="date">2024 - Present</span>
+                    <p>Lead designer and conceptual developer for a gamified waste management system.</p>
+                </div>
+
+                <div class="item">
+                    <h4>Web Development Portfolio</h4>
+                    <span class="date">Ongoing</span>
+                    <p>Designing and implementing responsive frontend layouts using HTML, CSS, and JavaScript.</p>
+                </div>
+            </section>
+
+            <section class="education">
+                <h3>Education</h3>
+
+                <div class="item">
+                    <h4>Associate in Computer Technology</h4>
+                    <p>Current Student</p>
+                </div>
+            </section>
+
+            <a href="index.html" class="btn">Back</a>
+
+        </main>
+    </div>
+
+    <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.onclick = () => {
+        navLinks.classList.toggle("active");
+    };
+    </script>
+
+</body>
+</html>

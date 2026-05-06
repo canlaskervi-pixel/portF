@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills</title>
+
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="skills.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">
+        <img src="images/logo.png" alt="Logo">
+    </div>
+
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+
+    <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html" class="active">Skills</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+        <a href="Education.html">Educational</a>
+    </div>
+</header>
+
+<!-- PAGE CONTENT -->
+<main class="main-content">
+    <div class="container">
+
+        <div class="feature-box">
+            <div class="image-section">
+                <img src="images/illustrator.webp">
+            </div>
+            <div class="description-section">
+                <h3>Adobe Illustrator</h3>
+                <p>The ultimate vector graphics editor.</p>
+                <button class="cta-button">Download</button>
+            </div>
+        </div>
+
+        <div class="feature-box">
+            <div class="image-section">
+                <img src="images/Adobe_Photoshop_CC_icon.svg.png">
+            </div>
+            <div class="description-section">
+                <h3>Photoshop</h3>
+                <p>Best for photo editing and design.</p>
+                <button class="cta-button">Download</button>
+            </div>
+        </div>
+
+        <div class="feature-box">
+            <div class="image-section">
+                <img src="images/Val-Console-Launch-Hero-1080-__-GAME-STORES-80b474d3ff38615edd0a-1900x1080.jpg">
+            </div>
+            <div class="description-section">
+                <h3>Valorant</h3>
+                <p>Game I enjoy playing.</p>
+                <button class="cta-button">Play</button>
+            </div>
+        </div>
+
+    </div>
+
+    <a href="index.html" class="btn">Back</a>
+</main>
+
+<script>
+const menuToggle = document.getElementById("menu-toggle");
+const navLinks = document.getElementById("nav-links");
+
+menuToggle.onclick = () => {
+    navLinks.classList.toggle("active");
+};
+</script>
+
+</body>
+</html>

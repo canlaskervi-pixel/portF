@@ -1,0 +1,87 @@
+/* RESET (light, safe for reuse) */
+.navbar * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #1f242d;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 8%;
+    border-bottom: 1px solid #0ef;
+}
+
+/* LOGO */
+.navbar .logo img {
+    width: 120px;
+    cursor: pointer;
+}
+
+/* NAV LINKS */
+.navbar .nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar .nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.navbar .nav-links a:hover,
+.navbar .nav-links a.active {
+    color: #0ef;
+}
+
+/* MENU TOGGLE */
+.navbar .menu-toggle {
+    display: none;
+    font-size: 2rem;
+    color: #0ef;
+    cursor: pointer;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+    .navbar .menu-toggle {
+        display: block;
+    }
+
+    .navbar .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+
+        background: #1f242d;
+        flex-direction: column;
+        text-align: center;
+
+        max-height: 0;
+        overflow: hidden;
+        transition: 0.3s ease;
+    }
+
+    .navbar .nav-links a {
+        padding: 15px;
+        display: block;
+    }
+
+    .navbar .nav-links.active {
+        max-height: 400px;
+    }
+}
